@@ -13,7 +13,7 @@
 
 Клонируйте репозиторий:
 ```
-git clone https://github.com/ваш-репозиторий/globus-parser.git
+git clone https://github.com/ds-ru/globus-parser.git
 cd globus-parser
 ```
 
